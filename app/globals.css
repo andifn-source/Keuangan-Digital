@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #10b981;
+  --brand-accent: #059669;
+}
+
+@layer utilities {
+  .bg-brand {
+    background-color: var(--brand-primary);
+  }
+  .bg-brand-accent {
+    background-color: var(--brand-accent);
+  }
+  .text-brand {
+    color: var(--brand-primary);
+  }
+  .border-brand {
+    border-color: var(--brand-primary);
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
